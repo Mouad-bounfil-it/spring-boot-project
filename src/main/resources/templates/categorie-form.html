@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" 
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajouter une Catégorie</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-zinc-50 text-zinc-900 min-h-screen antialiased">
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-zinc-200 sticky top-0 z-50 shadow-sm">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-8">
+                    <a href="/" class="text-xl font-bold text-zinc-900">🎬 Filmothèque</a>
+                    <div class="flex space-x-1">
+                        <a href="/film/all" class="text-zinc-600 hover:text-zinc-900 hover:bg-zinc-50 px-3 py-2 rounded-md text-sm font-medium transition-colors">Films</a>
+                        <a href="/categorie/all" class="text-zinc-900 px-3 py-2 rounded-md text-sm font-medium bg-zinc-100">Catégories</a>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <span class="text-zinc-600 text-sm" sec:authentication="name">User</span>
+                    <form th:action="@{/logout}" method="post">
+                        <button type="submit" class="px-4 py-2 text-sm font-medium text-zinc-600 hover:text-zinc-900 transition-colors">
+                            Déconnexion
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container mx-auto px-4 py-8 max-w-xl">
+        <!-- Header -->
+        <div class="mb-8">
+            <h1 class="text-3xl font-bold text-zinc-900">Ajouter une Catégorie</h1>
+            <p class="text-zinc-600 mt-1">Créez une nouvelle catégorie de films</p>
+        </div>
+
+        <!-- Form Card -->
+        <div class="bg-white border border-zinc-200 rounded-lg p-8 shadow-sm">
+            <form th:action="@{/categorie/add}" th:object="${categorie}" method="post" class="space-y-6">
+                <!-- Nom -->
+                <div>
+                    <label for="nom" class="block text-sm font-medium text-zinc-700 mb-2">
+                        Nom de la Catégorie <span class="text-red-500">*</span>
+                    </label>
+                    <input type="text" 
+                           id="nom" 
+                           th:field="*{nom}" 
+                           required
+                           class="w-full px-3 py-2 bg-white border border-zinc-300 rounded-md text-zinc-900 placeholder-zinc-400 focus:outline-none focus:ring-2 focus:ring-zinc-900 focus:border-transparent transition-colors"
+                           placeholder="Ex: Action, Comédie, Drame...">
+                </div>
+
+                <!-- Actions -->
+                <div class="flex items-center justify-between pt-6 border-t border-zinc-200">
+                    <a href="/categorie/all" 
+                       class="px-6 py-2.5 bg-white border border-zinc-300 text-zinc-900 text-sm font-medium rounded-md hover:bg-zinc-50 transition-colors">
+                        Annuler
+                    </a>
+                    <button type="submit" 
+                            class="px-6 py-2.5 bg-zinc-900 text-white text-sm font-medium rounded-md hover:bg-zinc-800 transition-colors shadow-sm">
+                        Enregistrer
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

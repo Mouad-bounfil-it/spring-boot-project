@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" 
+      xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filmothèque - Accueil</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-zinc-900 min-h-screen antialiased">
+    <div class="container mx-auto px-4 py-16 max-w-6xl">
+        <div class="flex flex-col items-center justify-center min-h-[80vh]">
+            <!-- Hero Section -->
+            <div class="text-center space-y-6">
+                <div class="space-y-4">
+                    <h1 class="text-6xl font-bold tracking-tight text-zinc-900">
+                        🎬 Filmothèque
+                    </h1>
+                    <p class="text-xl text-zinc-600 max-w-2xl mx-auto">
+                        Gérez votre collection de films et catégories avec élégance
+                    </p>
+                </div>
+
+                <!-- Auth Actions -->
+                <div class="pt-8 space-y-4">
+                    <!-- Anonymous User -->
+                    <div sec:authorize="isAnonymous()" class="space-y-4">
+                        <a href="/login" 
+                           class="inline-flex items-center justify-center px-8 py-3 text-sm font-medium rounded-md bg-zinc-900 text-white hover:bg-zinc-800 transition-colors duration-200 shadow-sm">
+                            Se connecter
+                        </a>
+                    </div>
+
+                    <!-- Authenticated User -->
+                    <div sec:authorize="isAuthenticated()" class="space-y-6">
+                        <div class="text-zinc-600">
+                            Bienvenue, <span class="text-zinc-900 font-medium" sec:authentication="name"></span>
+                        </div>
+                        
+                        <div class="flex flex-wrap gap-4 justify-center">
+                            <a href="/film/all" 
+                               class="inline-flex items-center justify-center px-6 py-3 text-sm font-medium rounded-md bg-zinc-900 text-white hover:bg-zinc-800 transition-colors duration-200 shadow-sm">
+                                Voir les Films
+                            </a>
+                            <a href="/categorie/all" 
+                               class="inline-flex items-center justify-center px-6 py-3 text-sm font-medium rounded-md bg-white text-zinc-900 hover:bg-zinc-50 border border-zinc-200 transition-colors duration-200 shadow-sm">
+                                Catégories
+                            </a>
+                        </div>
+
+                        <form th:action="@{/logout}" method="post" class="inline-block">
+                            <button type="submit" 
+                                    class="text-sm text-zinc-500 hover:text-zinc-900 transition-colors duration-200">
+                                Déconnexion →
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-24 w-full max-w-4xl">
+                <div class="p-6 rounded-lg bg-white border border-zinc-200 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="text-2xl mb-2">🎯</div>
+                    <h3 class="text-lg font-semibold mb-2 text-zinc-900">Gestion Simple</h3>
+                    <p class="text-sm text-zinc-600">Interface intuitive pour gérer vos films</p>
+                </div>
+                <div class="p-6 rounded-lg bg-white border border-zinc-200 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="text-2xl mb-2">🔐</div>
+                    <h3 class="text-lg font-semibold mb-2 text-zinc-900">Sécurisé</h3>
+                    <p class="text-sm text-zinc-600">Authentification et contrôle d'accès</p>
+                </div>
+                <div class="p-6 rounded-lg bg-white border border-zinc-200 shadow-sm hover:shadow-md transition-shadow">
+                    <div class="text-2xl mb-2">⚡</div>
+                    <h3 class="text-lg font-semibold mb-2 text-zinc-900">Rapide</h3>
+                    <p class="text-sm text-zinc-600">Performance optimale avec Spring Boot</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
