@@ -6,37 +6,35 @@
 
 ## Informations du Projet
 
-**Titre du Projet:** Filmothèque - Application CRUD de Gestion de Films  
-**Technologies:** Spring Boot 3, Spring Security 6, PostgreSQL, Thymeleaf, Tailwind CSS  
-**Architecture:** MVC (Model-View-Controller)  
-**Date:** Novembre 2025  
-
-
+**Titre du Projet:** Filmothèque - Application CRUD de Gestion de Films
+**Technologies:** Spring Boot 3, Spring Security 6, PostgreSQL, Thymeleaf, Tailwind CSS
+**Architecture:** MVC (Model-View-Controller)
+**Date:** Novembre 2025
 
 ## Projet
 
 1. Page d'accueil
-![](https://screendy-cdn.fra1.cdn.digitaloceanspaces.com/platfrom-v2/_files/file_1762046883557_Nov2Screenshot.png)
+   ![img](https://screendy-cdn.fra1.cdn.digitaloceanspaces.com/platfrom-v2/_files/file_1762046883557_Nov2Screenshot.png)
 2. Page de connexion
-![](https://screendy-cdn.fra1.cdn.digitaloceanspaces.com/platfrom-v2/_files/file_1762046949961_Nov2Screenshot2806x1446.png)
+   ![img](https://screendy-cdn.fra1.cdn.digitaloceanspaces.com/platfrom-v2/_files/file_1762046949961_Nov2Screenshot2806x1446.png)
 3. Liste des films (table)
-![](https://screendy-cdn.fra1.cdn.digitaloceanspaces.com/platfrom-v2/_files/file_1762046998969_Nov2Screenshot2806x14461.png)
+   ![img](https://screendy-cdn.fra1.cdn.digitaloceanspaces.com/platfrom-v2/_files/file_1762046998969_Nov2Screenshot2806x14461.png)
 4. Formulaire d'ajout/modifier de film
-![](https://screendy-cdn.fra1.cdn.digitaloceanspaces.com/platfrom-v2/_files/file_1762047057260_Nov2Screenshot1.png)
-![](https://screendy-cdn.fra1.cdn.digitaloceanspaces.com/platfrom-v2/_files/file_1762047216212_Nov2Screenshot2806x14463.png)
+   ![img](https://screendy-cdn.fra1.cdn.digitaloceanspaces.com/platfrom-v2/_files/file_1762047057260_Nov2Screenshot1.png)
+   ![img](https://screendy-cdn.fra1.cdn.digitaloceanspaces.com/platfrom-v2/_files/file_1762047216212_Nov2Screenshot2806x14463.png)
 5. Liste des catégories
-![](https://screendy-cdn.fra1.cdn.digitaloceanspaces.com/platfrom-v2/_files/file_1762047161037_Nov2Screenshot2806x14462.png)
+   ![](https://screendy-cdn.fra1.cdn.digitaloceanspaces.com/platfrom-v2/_files/file_1762047161037_Nov2Screenshot2806x14462.png)
 6. Formulaire d'ajout catégorie
-![](https://screendy-cdn.fra1.cdn.digitaloceanspaces.com/platfrom-v2/_files/file_1762047476440_Nov2Screenshot3.png)
+   ![](https://screendy-cdn.fra1.cdn.digitaloceanspaces.com/platfrom-v2/_files/file_1762047476440_Nov2Screenshot3.png)
 7. Page d'accueil connecté (user)
-![](https://screendy-cdn.fra1.cdn.digitaloceanspaces.com/platfrom-v2/_files/file_1762047290961_Nov2Screenshot2.png)
-8. Page d'accueil connecté (user)
-![](https://screendy-cdn.fra1.cdn.digitaloceanspaces.com/platfrom-v2/_files/file_1762046998969_Nov2Screenshot2806x14461.png)
-
+   ![](https://screendy-cdn.fra1.cdn.digitaloceanspaces.com/platfrom-v2/_files/file_1762047290961_Nov2Screenshot2.png)
+8. Page d'accueil connecté (Admin)
+   ![](https://screendy-cdn.fra1.cdn.digitaloceanspaces.com/platfrom-v2/_files/file_1762046998969_Nov2Screenshot2806x14461.png)
 
 ## Objectif du Projet
 
 Développer une application web complète permettant la gestion d'une bibliothèque de films avec les fonctionnalités suivantes :
+
 - Gestion CRUD (Create, Read, Update, Delete) des films
 - Gestion des catégories de films
 - Authentification et autorisation des utilisateurs
@@ -48,27 +46,30 @@ Développer une application web complète permettant la gestion d'une bibliothè
 ## Technologies Utilisées
 
 ### Backend
-| Technologie | Version | Utilisation |
-|------------|---------|-------------|
-| **Java** | 17 | Langage de programmation |
-| **Spring Boot** | 3.2.0 | Framework principal |
-| **Spring Security** | 6.x | Authentification et autorisation |
-| **Spring Data JPA** | 3.2.0 | Couche de persistance (ORM) |
-| **Hibernate** | 6.x | Implémentation JPA |
-| **PostgreSQL** | 15+ | Base de données relationnelle |
-| **Lombok** | Latest | Réduction du code boilerplate |
+
+| Technologie               | Version | Utilisation                      |
+| ------------------------- | ------- | -------------------------------- |
+| **Java**            | 17      | Langage de programmation         |
+| **Spring Boot**     | 3.2.0   | Framework principal              |
+| **Spring Security** | 6.x     | Authentification et autorisation |
+| **Spring Data JPA** | 3.2.0   | Couche de persistance (ORM)      |
+| **Hibernate**       | 6.x     | Implémentation JPA              |
+| **PostgreSQL**      | 15+     | Base de données relationnelle   |
+| **Lombok**          | Latest  | Réduction du code boilerplate   |
 
 ### Frontend
-| Technologie | Version | Utilisation |
-|------------|---------|-------------|
-| **Thymeleaf** | 3.2.0 | Moteur de templates |
+
+| Technologie            | Version   | Utilisation           |
+| ---------------------- | --------- | --------------------- |
+| **Thymeleaf**    | 3.2.0     | Moteur de templates   |
 | **Tailwind CSS** | 3.x (CDN) | Framework CSS moderne |
-| **HTML5/CSS3** | - | Structure et style |
+| **HTML5/CSS3**   | -         | Structure et style    |
 
 ### Outils de Build
-| Outil | Version | Utilisation |
-|-------|---------|-------------|
-| **Gradle** | 8.5 | Gestionnaire de build et dépendances |
+
+| Outil            | Version | Utilisation                           |
+| ---------------- | ------- | ------------------------------------- |
+| **Gradle** | 8.5     | Gestionnaire de build et dépendances |
 
 ---
 
@@ -76,55 +77,7 @@ Développer une application web complète permettant la gestion d'une bibliothè
 
 ### Architecture MVC
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│                    COUCHE PRÉSENTATION                       │
-│              (Templates Thymeleaf + Tailwind CSS)            │
-│  index.html | login.html | affiche.html | form.html         │
-└────────────────────────┬────────────────────────────────────┘
-                         │
-                         ▼
-┌─────────────────────────────────────────────────────────────┐
-│                    COUCHE CONTRÔLEUR                         │
-│                  (Spring MVC Controllers)                    │
-│  HomeController | FilmController | CategorieController       │
-└────────────────────────┬────────────────────────────────────┘
-                         │
-                         ▼
-┌─────────────────────────────────────────────────────────────┐
-│                     COUCHE SÉCURITÉ                          │
-│                   (Spring Security 6)                        │
-│         SecurityConfig | BCryptPasswordEncoder               │
-└────────────────────────┬────────────────────────────────────┘
-                         │
-                         ▼
-┌─────────────────────────────────────────────────────────────┐
-│                      COUCHE SERVICE                          │
-│                    (Business Logic)                          │
-│    ServiceFilm | ServiceCategorie (+ Interfaces)             │
-└────────────────────────┬────────────────────────────────────┘
-                         │
-                         ▼
-┌─────────────────────────────────────────────────────────────┐
-│                    COUCHE REPOSITORY                         │
-│                   (Spring Data JPA)                          │
-│          FilmRepository | CategorieRepository                │
-└────────────────────────┬────────────────────────────────────┘
-                         │
-                         ▼
-┌─────────────────────────────────────────────────────────────┐
-│                      COUCHE ENTITÉ                           │
-│                     (Domain Model)                           │
-│                  Film | Categorie (JPA)                      │
-└────────────────────────┬────────────────────────────────────┘
-                         │
-                         ▼
-┌─────────────────────────────────────────────────────────────┐
-│                    BASE DE DONNÉES                           │
-│                      (PostgreSQL)                            │
-│                Tables: film | categorie                      │
-└─────────────────────────────────────────────────────────────┘
-```
+![img](https://screendy-cdn.fra1.cdn.digitaloceanspaces.com/platfrom-v2/_files/file_1762048749683_MermaidChartVisualDiagramsNov22025.png)
 
 ---
 
@@ -133,38 +86,31 @@ Développer une application web complète permettant la gestion d'une bibliothè
 ### Schéma de la Base de Données
 
 #### Table: `categorie`
-| Colonne | Type | Contraintes |
-|---------|------|-------------|
-| id | SERIAL | PRIMARY KEY |
-| nom | VARCHAR(100) | NOT NULL |
+
+| Colonne | Type         | Contraintes |
+| ------- | ------------ | ----------- |
+| id      | SERIAL       | PRIMARY KEY |
+| nom     | VARCHAR(100) | NOT NULL    |
 
 #### Table: `film`
-| Colonne | Type | Contraintes |
-|---------|------|-------------|
-| id | SERIAL | PRIMARY KEY |
-| titre | VARCHAR(150) | NOT NULL |
-| description | TEXT | - |
-| anneeparution | INTEGER | - |
-| categorie_id | INTEGER | FOREIGN KEY → categorie(id) |
+
+| Colonne       | Type         | Contraintes                  |
+| ------------- | ------------ | ---------------------------- |
+| id            | SERIAL       | PRIMARY KEY                  |
+| titre         | VARCHAR(150) | NOT NULL                     |
+| description   | TEXT         | -                            |
+| anneeparution | INTEGER      | -                            |
+| categorie_id  | INTEGER      | FOREIGN KEY → categorie(id) |
 
 ### Relations
+
 - **Categorie** → **Film** : One-to-Many
 - Une catégorie peut contenir plusieurs films
 - Chaque film appartient à une seule catégorie
 
 ### Diagramme ER
 
-```
-┌──────────────────┐          ┌──────────────────┐
-│   CATEGORIE      │          │      FILM        │
-├──────────────────┤          ├──────────────────┤
-│ id (PK)          │ 1      * │ id (PK)          │
-│ nom              │──────────│ titre            │
-└──────────────────┘          │ description      │
-                              │ anneeparution    │
-                              │ categorie_id(FK) │
-                              └──────────────────┘
-```
+![](https://screendy-cdn.fra1.cdn.digitaloceanspaces.com/platfrom-v2/_files/file_1762048945666_MermaidChartVisualDiagramsNov220251.png)
 
 ---
 
@@ -175,33 +121,36 @@ Développer une application web complète permettant la gestion d'une bibliothè
 **Configuration:** `SecurityConfig.java`
 
 #### 1. Encodage des Mots de Passe
+
 - **BCryptPasswordEncoder** pour le hachage sécurisé
 - Les mots de passe ne sont jamais stockés en clair
 
 #### 2. Gestion des Utilisateurs
+
 - **InMemoryUserDetailsManager** pour les utilisateurs
 - Deux rôles définis: `USER` et `ADMIN`
 
 #### 3. Utilisateurs Configurés
 
-| Nom d'utilisateur | Mot de passe | Rôle | Permissions |
-|-------------------|--------------|------|-------------|
-| admin | admin | ADMIN | Accès complet CRUD |
-| user1 | 1234 | USER | Lecture seule |
+| Nom d'utilisateur | Mot de passe | Rôle | Permissions         |
+| ----------------- | ------------ | ----- | ------------------- |
+| admin             | admin        | ADMIN | Accès complet CRUD |
+| user1             | 1234         | USER  | Lecture seule       |
 
 #### 4. Règles d'Autorisation
 
-| Route | Accès | Méthodes HTTP |
-|-------|-------|---------------|
-| `/` | Public | GET |
-| `/login` | Public | GET, POST |
-| `/film/all` | Authentifié | GET |
-| `/film/add` | ADMIN uniquement | GET, POST |
-| `/film/update/{id}` | ADMIN uniquement | GET, POST |
-| `/film/delete/{id}` | ADMIN uniquement | GET |
-| `/categorie/**` | Authentifié | ALL |
+| Route                 | Accès           | Méthodes HTTP |
+| --------------------- | ---------------- | -------------- |
+| `/`                 | Public           | GET            |
+| `/login`            | Public           | GET, POST      |
+| `/film/all`         | Authentifié     | GET            |
+| `/film/add`         | ADMIN uniquement | GET, POST      |
+| `/film/update/{id}` | ADMIN uniquement | GET, POST      |
+| `/film/delete/{id}` | ADMIN uniquement | GET            |
+| `/categorie/**`     | Authentifié     | ALL            |
 
 #### 5. Sécurité au Niveau Méthode
+
 ```java
 @PreAuthorize("hasRole('ADMIN')")
 public String addFilm(@ModelAttribute Film film) {
@@ -263,24 +212,28 @@ filmotheque/
 ### 1. Gestion des Films (CRUD Complet)
 
 #### CREATE - Ajouter un Film
+
 - **Route:** `GET/POST /film/add`
 - **Accès:** ADMIN uniquement
 - **Fonctionnalité:** Formulaire pour créer un nouveau film
 - **Validation:** Titre, année et catégorie obligatoires
 
 #### READ - Afficher les Films
+
 - **Route:** `GET /film/all`
 - **Accès:** Tous les utilisateurs authentifiés
 - **Fonctionnalité:** Liste tous les films dans un tableau
 - **Affichage:** Titre, catégorie, année, description
 
 #### UPDATE - Modifier un Film
+
 - **Route:** `GET/POST /film/update/{id}`
 - **Accès:** ADMIN uniquement
 - **Fonctionnalité:** Formulaire pré-rempli pour modification
 - **Validation:** Mêmes règles que CREATE
 
 #### DELETE - Supprimer un Film
+
 - **Route:** `GET /film/delete/{id}`
 - **Accès:** ADMIN uniquement
 - **Fonctionnalité:** Suppression avec confirmation JavaScript
@@ -288,16 +241,19 @@ filmotheque/
 ### 2. Gestion des Catégories
 
 #### Lister les Catégories
+
 - **Route:** `GET /categorie/all`
 - **Accès:** Tous les utilisateurs authentifiés
 - **Affichage:** Table avec ID et nom
 
 #### Ajouter une Catégorie
+
 - **Route:** `GET/POST /categorie/add`
 - **Accès:** ADMIN uniquement
 - **Validation:** Nom obligatoire
 
 #### Supprimer une Catégorie
+
 - **Route:** `GET /categorie/delete/{id}`
 - **Accès:** ADMIN uniquement
 - **Cascade:** Supprime aussi les films associés
@@ -305,17 +261,20 @@ filmotheque/
 ### 3. Authentification et Autorisation
 
 #### Page de Connexion
+
 - Formulaire personnalisé avec Tailwind CSS
 - Messages d'erreur pour identifiants incorrects
 - Message de succès après déconnexion
 - Option "Se souvenir de moi"
 
 #### Gestion de Session
+
 - Création de session après connexion réussie
 - Redirection automatique vers `/film/all`
 - Déconnexion avec nettoyage de session
 
 #### Contrôle d'Accès
+
 - Vérification des rôles via `@PreAuthorize`
 - Affichage conditionnel dans les templates (Thymeleaf Security)
 - Redirection vers login si non authentifié
@@ -327,6 +286,7 @@ filmotheque/
 ### Design System - Shadcn UI Light Theme
 
 **Palette de Couleurs:**
+
 - **Background:** `white` / `zinc-50`
 - **Text:** `zinc-900` (primaire) / `zinc-600` (secondaire)
 - **Borders:** `zinc-200`
@@ -334,6 +294,7 @@ filmotheque/
 - **Hover:** `zinc-50` / `zinc-800`
 
 **Composants:**
+
 - Cards avec bordures subtiles
 - Tables avec hover effects
 - Formulaires avec états de focus
@@ -343,18 +304,21 @@ filmotheque/
 ### Pages Développées
 
 #### 1. Page d'Accueil (`index.html`)
+
 - Hero section avec titre du projet
 - Boutons de connexion/navigation
 - Cards de fonctionnalités
 - Design responsive
 
 #### 2. Page de Connexion (`login.html`)
+
 - Formulaire centré
 - Affichage des comptes de test
 - Messages d'erreur/succès
 - Design épuré
 
 #### 3. Liste des Films (`affiche.html`)
+
 - **Format Table** avec colonnes:
   - Titre
   - Catégorie (badge)
@@ -366,17 +330,20 @@ filmotheque/
 - État vide avec message
 
 #### 4. Formulaire Film (`form.html`)
+
 - Champs: Titre, Description, Année, Catégorie
 - Validation HTML5
 - Mode création/édition dynamique
 - Boutons Annuler/Enregistrer
 
 #### 5. Liste des Catégories (`categories.html`)
+
 - Table simple: ID, Nom, Actions
 - Bouton Ajouter (ADMIN)
 - Suppression avec confirmation
 
 #### 6. Formulaire Catégorie (`categorie-form.html`)
+
 - Champ unique: Nom
 - Validation
 - Design cohérent
@@ -411,6 +378,7 @@ spring.thymeleaf.cache=false
 ### Commandes de Déploiement
 
 #### 1. Création de la Base de Données
+
 ```bash
 psql -U postgres -c "CREATE DATABASE filmotheque_db;"
 psql -U postgres -d filmotheque_db -f database/schema.sql
@@ -418,16 +386,19 @@ psql -U postgres -d filmotheque_db -f database/sample-data.sql
 ```
 
 #### 2. Compilation du Projet
+
 ```bash
 ./gradlew build
 ```
 
 #### 3. Lancement de l'Application
+
 ```bash
 ./gradlew bootRun
 ```
 
 #### 4. Accès à l'Application
+
 ```
 URL: http://localhost:8080
 ```
@@ -437,6 +408,7 @@ URL: http://localhost:8080
 ## Données d'Exemple
 
 ### Catégories Créées (8)
+
 1. Action
 2. Comédie
 3. Drame
@@ -447,6 +419,7 @@ URL: http://localhost:8080
 8. Animation
 
 ### Films Exemples (10)
+
 1. **Inception** (2010) - Science-Fiction
 2. **The Dark Knight** (2008) - Action
 3. **Forrest Gump** (1994) - Drame
@@ -465,6 +438,7 @@ URL: http://localhost:8080
 ### Tests Effectués
 
 #### 1. Tests Fonctionnels
+
 - ✅ Connexion avec admin/admin
 - ✅ Connexion avec user1/1234
 - ✅ Ajout d'un nouveau film (ADMIN)
@@ -477,6 +451,7 @@ URL: http://localhost:8080
 - ✅ Déconnexion
 
 #### 2. Tests de Sécurité
+
 - ✅ Redirection vers login si non authentifié
 - ✅ Blocage des routes admin pour USER
 - ✅ Encodage BCrypt des mots de passe
@@ -484,6 +459,7 @@ URL: http://localhost:8080
 - ✅ CSRF protection active
 
 #### 3. Tests d'Interface
+
 - ✅ Responsive design (mobile, tablet, desktop)
 - ✅ Hover effects fonctionnels
 - ✅ Formulaires avec validation
@@ -491,6 +467,7 @@ URL: http://localhost:8080
 - ✅ Navigation intuitive
 
 #### 4. Tests de Persistance
+
 - ✅ Données sauvegardées en base
 - ✅ Relations maintenues (Film → Categorie)
 - ✅ Cascade delete fonctionnel
@@ -501,6 +478,7 @@ URL: http://localhost:8080
 ## Compétences Acquises
 
 ### Techniques
+
 1. **Architecture MVC** - Séparation des responsabilités
 2. **Spring Boot 3** - Framework moderne Java
 3. **Spring Security 6** - Authentification et autorisation
@@ -512,6 +490,7 @@ URL: http://localhost:8080
 9. **Git** - Versioning (implicite)
 
 ### Concepts
+
 1. **CRUD Operations** - Create, Read, Update, Delete
 2. **Relations JPA** - One-to-Many, Many-to-One
 3. **BCrypt** - Hachage de mots de passe
@@ -526,6 +505,7 @@ URL: http://localhost:8080
 ## Améliorations Possibles
 
 ### Court Terme
+
 1. **Pagination** - Pour les listes de films
 2. **Recherche** - Par titre, catégorie, année
 3. **Tri** - Colonnes triables dans le tableau
@@ -533,6 +513,7 @@ URL: http://localhost:8080
 5. **Messages Flash** - Confirmation des actions
 
 ### Moyen Terme
+
 1. **Upload d'images** - Affiches de films
 2. **Évaluation** - Système de notes
 3. **Commentaires** - Reviews des films
@@ -540,6 +521,7 @@ URL: http://localhost:8080
 5. **Export** - CSV/PDF des données
 
 ### Long Terme
+
 1. **API REST** - Endpoints JSON
 2. **Authentification JWT** - Pour API
 3. **Base de données utilisateurs** - Au lieu de InMemory
@@ -550,10 +532,10 @@ URL: http://localhost:8080
 
 ---
 
-
 ## Références et Documentation
 
 ### Documentation Officielle
+
 1. [Spring Boot Documentation](https://spring.io/projects/spring-boot)
 2. [Spring Security Reference](https://docs.spring.io/spring-security/reference/)
 3. [Spring Data JPA](https://spring.io/projects/spring-data-jpa)
@@ -562,6 +544,7 @@ URL: http://localhost:8080
 6. [Tailwind CSS](https://tailwindcss.com/docs)
 
 ### Ressources Utilisées
+
 - Stack Overflow pour le debugging
 - Baeldung pour les tutoriels Spring
 - GitHub pour les exemples de code
@@ -574,14 +557,16 @@ URL: http://localhost:8080
 Ce projet de Filmothèque démontre la maîtrise des concepts fondamentaux du développement web moderne avec Spring Boot 3:
 
 ### Points Forts
-✅ **Architecture solide** - MVC bien structuré  
-✅ **Sécurité robuste** - Spring Security 6 avec BCrypt  
-✅ **Persistance efficace** - JPA/Hibernate avec PostgreSQL  
-✅ **Interface moderne** - Tailwind CSS avec design Shadcn  
-✅ **Code propre** - Utilisation de Lombok, séparation des couches  
-✅ **Fonctionnalités complètes** - CRUD complet sur deux entités  
+
+✅ **Architecture solide** - MVC bien structuré
+✅ **Sécurité robuste** - Spring Security 6 avec BCrypt
+✅ **Persistance efficace** - JPA/Hibernate avec PostgreSQL
+✅ **Interface moderne** - Tailwind CSS avec design Shadcn
+✅ **Code propre** - Utilisation de Lombok, séparation des couches
+✅ **Fonctionnalités complètes** - CRUD complet sur deux entités
 
 ### Objectifs Atteints
+
 - ✅ Application web fonctionnelle et déployable
 - ✅ Base de données relationnelle avec relations
 - ✅ Authentification et autorisation opérationnelles
@@ -589,7 +574,9 @@ Ce projet de Filmothèque démontre la maîtrise des concepts fondamentaux du d�
 - ✅ Code maintenable et extensible
 
 ### Valeur Pédagogique
+
 Ce projet constitue une base solide pour comprendre:
+
 - L'écosystème Spring
 - Les architectures web modernes
 - La sécurité applicative
@@ -600,5 +587,4 @@ Le code source complet est disponible et documenté, prêt pour une démonstrati
 
 ---
 
-**Date de réalisation:** Novembre 2025  
-
+**Date de réalisation:** Novembre 2025
